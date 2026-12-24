@@ -1,7 +1,3 @@
-<h1 align="left">Welcome</h1>
-
-###
-
 <p align="left">Hey</p>
 
 <p align="left"><a href="https://willkatabian.com/" target="_blank">willkatabian.com</a></p>
